@@ -303,7 +303,7 @@ group { name: "e/widgets/toolbar/item";
             rel1.offset: 3 -7;
             rel1.relative: 0.0 1.0;
             rel1.to: "shadow2";
-            rel2.offset: -3 2;
+            rel2.offset: -3 0;
             rel2.to: "shadow2";
             image.normal: "horizontal_separated_bar_small_glow.png";
             image.border: 4 4 4 4;
