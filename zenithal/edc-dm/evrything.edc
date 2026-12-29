@@ -157,24 +157,24 @@ group { name: "e/modules/everything/selector_item";
          description { state: "default" 0.0;
          }
       }
-      part { name: "shadow1"; mouse_events: 0;
-         description { state: "default" 0.0;
-            image.normal: "shadow_inset_bevels.png";
-            image.border: 12 12 10 11;
-            rel1.offset: 0 7;
-            visible: 0;
-         }
-         description { state: "selected" 0.0;
-            inherit: "default" 0.0;
-            visible: 1;
-         }
-      }
+      //~ part { name: "shadow1"; mouse_events: 0;
+         //~ description { state: "default" 0.0;
+            //~ image.normal: "shadow_inset_bevels.png";
+            //~ image.border: 12 12 10 11;
+            //~ rel1.offset: 0 7;
+            //~ visible: 0;
+         //~ }
+         //~ description { state: "selected" 0.0;
+            //~ inherit: "default" 0.0;
+            //~ visible: 1;
+         //~ }
+      //~ }
       part { name: "shadow2"; mouse_events: 0;
          description { state: "default" 0.0;
             rel1.offset: 1 0;
-            rel1.to: "shadow1";
+            //~ rel1.to: "shadow1";
             rel2.offset: -2 -1;
-            rel2.to: "shadow1";
+            //~ rel2.to: "shadow1";
             image.normal: "shadow_angled_in_sides.png";
             image.border: 12 12 12 12;
             image.middle: 0;
@@ -342,7 +342,7 @@ group { name: "e/modules/everything/selector_item";
          target: "e.text.plugin";
          target: "label2";
          target: "label3";
-         target: "shadow1";
+         //~ target: "shadow1";
          target: "shadow2";
          target: "bar";
       }
@@ -353,7 +353,7 @@ group { name: "e/modules/everything/selector_item";
          target: "e.text.plugin";
          target: "label2";
          target: "label3";
-         target: "shadow1";
+         //~ target: "shadow1";
          target: "shadow2";
          target: "bar";
       }
@@ -749,26 +749,26 @@ group { name: "e/modules/everything/tab_item";
    images.image: "shadow_angled_in_sides.png" COMP;
    images.image: "horizontal_separated_bar_small_glow.png" COMP;
    parts {
-      part { name: "shadow1"; mouse_events: 0;
-         scale: 1;
-         description { state: "default" 0.0;
-            min: 20 10;
-            image.normal: "shadow_inset_bevels.png";
-            image.border: 12 12 10 11;
-            rel2.offset: 0 -4;
-            visible: 0;
-         }
-         description { state: "selected" 0.0;
-            inherit: "default" 0.0;
-            visible: 1;
-         }
-      }
+      //~ part { name: "shadow1"; mouse_events: 0;
+         //~ scale: 1;
+         //~ description { state: "default" 0.0;
+            //~ min: 20 10;
+            //~ image.normal: "shadow_inset_bevels.png";
+            //~ image.border: 12 12 10 11;
+            //~ rel2.offset: 0 -4;
+            //~ visible: 0;
+         //~ }
+         //~ description { state: "selected" 0.0;
+            //~ inherit: "default" 0.0;
+            //~ visible: 1;
+         //~ }
+      //~ }
       part { name: "shadow2"; mouse_events: 0;
          description { state: "default" 0.0;
             rel1.offset: 1 0;
-            rel1.to: "shadow1";
+            //~ rel1.to: "shadow1";
             rel2.offset: -2 -1;
-            rel2.to: "shadow1";
+            //~ rel2.to: "shadow1";
             image.normal: "shadow_angled_in_sides.png";
             image.border: 12 12 12 12;
             image.middle: 0;
@@ -856,7 +856,7 @@ group { name: "e/modules/everything/tab_item";
          action: STATE_SET "selected" 0.0;
          target: "e.text.label";
          target: "label2";
-         target: "shadow1";
+         //~ target: "shadow1";
          target: "shadow2";
          target: "bar";
       }
@@ -865,7 +865,7 @@ group { name: "e/modules/everything/tab_item";
          action: STATE_SET "default" 0.0;
          target: "e.text.label";
          target: "label2";
-         target: "shadow1";
+         //~ target: "shadow1";
          target: "shadow2";
          target: "bar";
       }
